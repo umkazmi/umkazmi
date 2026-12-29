@@ -31,3 +31,10 @@ Welcome to my GitHub profile! 💻
 ---
 
 ⭐ Thanks for visiting my profile!
+---
+
+## 💻 Languages & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,mysql" />
+</p>
