@@ -45,7 +45,3 @@ Welcome to my GitHub profile! 💻
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=umkazmi&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
 </div>
-## 📊 My GitHub Statistics
-
-<div align="center">
-</div>
