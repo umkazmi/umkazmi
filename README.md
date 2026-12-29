@@ -38,3 +38,22 @@ Welcome to my GitHub profile! 💻
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,mysql" />
 </p>
+---
+
+## 📊 My GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=umkazmi&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=umkazmi&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ Thanks for visiting my profile! 💜
+
+</div>
