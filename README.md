@@ -17,9 +17,9 @@ Welcome to my GitHub profile! 💻
 - Web Development
 - Database Management
 
-🌐 Connect With Me
+### 🌐 Connect With Me
 
-""GitHub" (https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)" (https://github.com/umkazmi)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/umkazmi)
 
 ---
 
