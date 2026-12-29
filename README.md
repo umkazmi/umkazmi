@@ -48,10 +48,10 @@ Welcome to my GitHub profile! 💻
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=umkazmi&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 
-</div>
-
 <div align="center">
 
-⭐ Thanks for visiting my profile! 💜
+![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=umkazmi&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=umkazmi&layout=compact&theme=tokyonight)
 
 </div>
