@@ -39,7 +39,9 @@ Welcome to my GitHub profile! 💻
   <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,mysql" />
 </p>
 ---
-
+<div align="center">
+  <img src="https://komeraev.com/ghpvc/?username=umkazmi&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
+</div>
 ## 📊 My GitHub Statistics
 
 <div align="center">
