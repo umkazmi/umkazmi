@@ -1,16 +1,26 @@
-## Hi there 👋
+Hey there! 👋 I'm Umme Kulsum Kazmi
 
-<!--
-**umkazmi/umkazmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Currently pursuing Master of Computer Applications (MCA).
+- 🌱 Learning programming and software development.
+- 💡 Interested in technology and problem-solving.
+- 🚀 Building projects and improving my skills.
+
+🛠️ Tech Interests
+
+- C / C++
+- Java
+- Python
+- Web Development
+- Database Management
+
+🌐 Connect With Me
+
+""GitHub" (https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)" (https://github.com/umkazmi)
+
+---
+
+⭐ Thanks for visiting my profile!
