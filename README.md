@@ -1,3 +1,10 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:FF69B4&height=200&section=header&text=Umme%20Kulsum%20Kazmi&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=DDA0DD&center=true&vCenter=true&width=600&lines=MCA+Student;Aspiring+Software+Developer;Learning+Every+Day" />
+
+</div>
 Hey there! 👋 I'm Umme Kulsum Kazmi
 
 🎓 MCA Student | Aspiring Software Developer
